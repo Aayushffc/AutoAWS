@@ -13,3 +13,4 @@ terraform.tfvars
 # Node modules
 node_modules/
 npm-debug.log*
+config.bat
